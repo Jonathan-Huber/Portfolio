@@ -80,9 +80,9 @@ function SkillsCloud() {
         // Taille du texte selon le niveau
         const sizeClass =
           skill.level === 5
-            ? "text-3xl"
+            ? "text-5xl"
             : skill.level === 4
-              ? "text-xl"
+              ? "text-3xl"
               : skill.level === 3
                 ? "text-lg"
                 : "text-sm";
